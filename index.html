@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kieran — Developer | kieran-dev.com</title>
+  <meta name="description" content="Kieran's Frutiger Aero developer portfolio and projects at kieran-dev.com." />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
+
+  <!-- Clean humanist sans-serif fonts that pair naturally with Frutiger Aero -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Frutiger Aero Wallpaper & Atmospheric Layers -->
+  <div class="aero-backdrop" aria-hidden="true">
+    <div class="aero-wallpaper"></div>
+    <div class="aero-aurora"></div>
+    <div class="aero-sunbeam"></div>
+    <div class="aero-vignette"></div>
+  </div>
+
+  <!-- Interactive Floating Bubbles Layer -->
+  <div id="bubble-layer" class="bubble-layer" aria-hidden="true"></div>
+
+  <!-- Floating Aero Glass Navigation Bar -->
+  <header class="aero-navbar-wrap">
+    <nav class="aero-navbar glass-panel" aria-label="Primary navigation">
+      <a href="#top" class="brand-link" data-sfx="click">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <span id="nav-domain" class="brand-text">kieran-dev.com</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about" class="nav-pill" data-sfx="hover click">About</a>
+        <a href="#projects" class="nav-pill" data-sfx="hover click">Projects</a>
+        <a href="#contact" class="nav-pill" data-sfx="hover click">Contact</a>
+      </div>
+
+      <div class="nav-utilities">
+        <span id="pop-counter" class="utility-pill pop-counter hidden" title="Bubbles popped">
+          <span class="pop-dot" aria-hidden="true"></span>
+          <span id="pop-count-num">0</span>
+        </span>
+
+        <span id="live-clock" class="utility-pill live-clock" title="Local time">--:--</span>
+
+        <button
+          id="sound-toggle"
+          type="button"
+          class="utility-pill sound-toggle is-on"
+          aria-pressed="true"
+          title="Toggle Frutiger Aero sound effects"
+        >
+          <svg class="icon-sound-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+          <span class="sound-label">SFX</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="page-container">
+    <!-- Hero / About Me Section -->
+    <section id="about" class="section hero-section">
+      <div class="glass-window hero-card">
+        <!-- Subtle Vista/7 Glass Window Header Strip -->
+        <div class="window-chrome">
+          <div class="window-title">
+            <span class="mini-orb" aria-hidden="true"></span>
+            <span>Welcome to kieran-dev.com</span>
+          </div>
+          <div class="window-status">
+            <span class="online-dot" aria-hidden="true"></span>
+            <span id="profile-status">Online — Building new things</span>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="avatar-column">
+            <div class="avatar-frame" data-sfx="hover">
+              <div class="avatar-ring"></div>
+              <img
+                id="profile-avatar"
+                src="assets/avatar.jpg"
+                alt="Kieran's Frutiger Aero avatar"
+                class="avatar-img"
+              />
+              <div class="avatar-gloss" aria-hidden="true"></div>
+              <span class="avatar-presence" title="Online" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="bio-column">
+            <div class="tagline-pill">
+              <span class="tagline-shine" aria-hidden="true"></span>
+              <span id="profile-tagline">Developer</span>
+            </div>
+
+            <h1 id="profile-name" class="hero-name">Kieran</h1>
+
+            <div id="profile-bio" class="hero-bio">
+              <!-- Populated from config.js -->
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="aero-btn aero-btn-aqua" data-sfx="hover click">
+                <span class="btn-gloss" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+                <span>Explore Projects</span>
+              </a>
+
+              <a href="#contact" class="aero-btn aero-btn-emerald" data-sfx="hover click">
+                <span class="btn-gloss" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Get in Touch</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="section-header glass-pill-header">
+        <div class="section-icon-orb orb-aqua" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </div>
+        <div>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Things I've built, tinkered with, and shipped.</p>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid">
+        <!-- Project cards dynamically rendered from config.js -->
+      </div>
+    </section>
+
+    <!-- Contact / Find Me Section -->
+    <section id="contact" class="section contact-section">
+      <div class="glass-window contact-card">
+        <div class="contact-inner">
+          <div class="section-icon-orb orb-emerald contact-orb" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+
+          <h2 id="contact-heading" class="section-title">Find Me Online</h2>
+          <p id="contact-subtitle" class="contact-subtitle">
+            Want to chat about a project, collaborate, or just say hi? Reach out below.
+          </p>
+
+          <div class="contact-grid">
+            <!-- GitHub Card -->
+            <a
+              id="github-link"
+              href="https://github.com/kierandevv"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-tile tile-github"
+              data-sfx="hover click"
+            >
+              <span class="tile-gloss" aria-hidden="true"></span>
+              <span class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </span>
+              <span class="contact-tile-info">
+                <span class="contact-tile-label">GitHub</span>
+                <span id="github-handle" class="contact-tile-handle">@kierandevv</span>
+              </span>
+              <span class="contact-tile-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <!-- Discord Card (Click to Copy) -->
+            <button
+              id="discord-btn"
+              type="button"
+              class="contact-tile tile-discord"
+              data-sfx="hover click"
+            >
+              <span class="tile-gloss" aria-hidden="true"></span>
+              <span class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                  <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/>
+                </svg>
+              </span>
+              <span class="contact-tile-info">
+                <span class="contact-tile-label">Discord</span>
+                <span id="discord-handle" class="contact-tile-handle">kierandev.</span>
+              </span>
+              <span class="contact-tile-badge">Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aero-footer">
+    <div class="glass-panel footer-pill">
+      <span>© <span id="footer-year">2026</span> Kieran · <strong id="footer-domain">kieran-dev.com</strong></span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <span class="footer-hint">Tip: Click the floating bubbles to pop them!</span>
+    </div>
+  </footer>
+
+  <!-- Glossy Aero Toast Notification -->
+  <div id="aero-toast" class="aero-toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

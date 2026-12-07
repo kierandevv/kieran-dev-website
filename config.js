@@ -9,7 +9,6 @@
 window.SITE_CONFIG = {
   profile: {
     name: "Kieran",
-    tagline: "Developer",
     domain: "kieran-dev.com",
     status: "Online — Building new things",
     avatar: "assets/avatar.jpg",
@@ -23,6 +22,7 @@ window.SITE_CONFIG = {
    * Projects List
    * Copy and paste any project block below to add more!
    * Available accent themes: "aqua" | "emerald" | "cobalt" | "teal"
+   * Available icons: "gamepad" | "music" | "globe" | "code" | "spark" | "terminal"
    */
   projects: [
     {
@@ -32,18 +32,21 @@ window.SITE_CONFIG = {
       tags: ["Static Recompilation", "Windows x86-64", "Nintendo Switch"],
       githubUrl: "https://github.com/kierandevv/VacationRecomp",
       privateRepo: true,
+      releasesUrl: "",
       liveUrl: "",
       accent: "aqua",
-      icon: "spark"
+      icon: "gamepad"
     },
     {
-      title: "Coming Soon",
+      title: "VistaVibe",
       description:
-        "A new project is currently in the works. Check back soon to see what's next!",
-      tags: ["In Development"],
-      comingSoon: true,
+        "An open-source, Frutiger Aero themed local PC music player built with Rust and Tauri v2, featuring real-time FFT visualizers, a 10-band equalizer, synced lyrics, and internet radio.",
+      tags: ["Rust", "Tauri v2", "TypeScript", "Music Player"],
+      githubUrl: "https://github.com/kierandevv/VistaVibe",
+      releasesUrl: "https://github.com/kierandevv/VistaVibe/releases",
+      liveUrl: "",
       accent: "emerald",
-      icon: "code"
+      icon: "music"
     },
     {
       title: "Coming Soon",
@@ -75,6 +78,11 @@ window.SITE_CONFIG = {
       label: "GitHub",
       handle: "@kierandevv",
       url: "https://github.com/kierandevv"
+    },
+    youtube: {
+      label: "YouTube",
+      handle: "@kieran-dev",
+      url: "https://www.youtube.com/@kieran-dev"
     },
     discord: {
       label: "Discord",

@@ -153,14 +153,17 @@
      2. Inline SVG Icon Helpers
      ------------------------------------------------------------------------ */
   const ICONS = {
-    globe: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>`,
-    spark: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"></path></svg>`,
-    terminal: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>`,
-    code: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`,
+    gamepad: `<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><line x1="15" y1="13" x2="15.01" y2="13"></line><line x1="18" y1="11" x2="18.01" y2="11"></line><rect x="2" y="6" width="20" height="12" rx="4"></rect></svg>`,
+    music: `<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>`,
+    globe: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>`,
+    spark: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"></path></svg>`,
+    terminal: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>`,
+    code: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`,
     github: `<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>`,
-    lock: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>`,
-    clock: `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>`,
-    external: `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`
+    download: `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>`,
+    lock: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>`,
+    clock: `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>`,
+    external: `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`
   };
 
   /* ------------------------------------------------------------------------
@@ -177,7 +180,7 @@
   function hydrateProfile() {
     const { profile, contact } = config;
 
-    document.title = `${profile.name} — ${profile.tagline} | ${profile.domain}`;
+    document.title = `${profile.name} | ${profile.domain}`;
 
     const setText = (id, text) => {
       const el = document.getElementById(id);
@@ -188,7 +191,6 @@
     setText("footer-domain", profile.domain);
     setText("footer-year", String(new Date().getFullYear()));
     setText("profile-name", profile.name);
-    setText("profile-tagline", profile.tagline);
     setText("profile-status", profile.status);
 
     const avatarEl = document.getElementById("profile-avatar");
@@ -216,8 +218,13 @@
         interestsRow.appendChild(label);
 
         profile.interests.forEach((item) => {
-          const pill = document.createElement("span");
+          const pill = document.createElement("a");
           pill.className = "interest-pill";
+          pill.href = `https://www.google.com/search?q=${encodeURIComponent(item)}`;
+          pill.target = "_blank";
+          pill.rel = "noopener noreferrer";
+          pill.dataset.sfx = "hover click";
+          pill.title = `Search "${item}"`;
           pill.textContent = item;
           interestsRow.appendChild(pill);
         });
@@ -235,6 +242,12 @@
       if (ghLink && contact.github) {
         ghLink.href = contact.github.url;
         setText("github-handle", contact.github.handle);
+      }
+
+      const ytLink = document.getElementById("youtube-link");
+      if (ytLink && contact.youtube) {
+        ytLink.href = contact.youtube.url;
+        setText("youtube-handle", contact.youtube.handle);
       }
 
       if (contact.discord) {
@@ -274,6 +287,14 @@
           </a>`
         : "";
 
+      const releasesBtn = project.releasesUrl
+        ? `<a href="${escapeAttr(project.releasesUrl)}" target="_blank" rel="noopener noreferrer" class="aero-btn aero-btn-emerald aero-btn-sm" data-sfx="hover click">
+            <span class="btn-gloss" aria-hidden="true"></span>
+            ${ICONS.download}
+            <span>Download</span>
+          </a>`
+        : "";
+
       const liveBtn = project.liveUrl
         ? `<a href="${escapeAttr(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="aero-btn aero-btn-glass aero-btn-sm" data-sfx="hover click">
             <span class="btn-gloss" aria-hidden="true"></span>
@@ -300,6 +321,7 @@
         <div class="project-tags">${tagsHtml}</div>
         <div class="project-links">
           ${githubBtn}
+          ${releasesBtn}
           ${liveBtn}
           ${comingSoonFooter}
         </div>
@@ -346,28 +368,37 @@
     const BUBBLE_COUNT = 15;
 
     function createBubble(initialSpread = false) {
+      const wrap = document.createElement("div");
+      wrap.className = "aero-bubble-wrap";
+
       const bubble = document.createElement("div");
       bubble.className = "aero-bubble";
+      wrap.appendChild(bubble);
 
-      const size = Math.round(22 + Math.random() * 54); // 22px - 76px
-      const leftPct = Math.random() * 96;
-      const duration = (13 + Math.random() * 14).toFixed(1);
-      const sway = Math.round((Math.random() - 0.5) * 70);
-      const opacity = (0.46 + Math.random() * 0.36).toFixed(2);
+      const size = Math.round(28 + Math.random() * 50); // 28px - 78px
+      const leftPct = 2 + Math.random() * 92;
+      const duration = (15 + Math.random() * 14).toFixed(1);
+      const sway = Math.round((Math.random() - 0.5) * 64);
+      const opacity = (0.5 + Math.random() * 0.34).toFixed(2);
       const delay = initialSpread ? -(Math.random() * Number(duration)) : 0;
 
-      bubble.style.width = `${size}px`;
-      bubble.style.height = `${size}px`;
-      bubble.style.left = `${leftPct}%`;
-      bubble.style.setProperty("--rise-duration", `${duration}s`);
-      bubble.style.setProperty("--sway-x", `${sway}px`);
-      bubble.style.setProperty("--bubble-opacity", opacity);
-      bubble.style.animationDelay = `${delay}s`;
+      wrap.style.width = `${size + 18}px`;
+      wrap.style.height = `${size + 18}px`;
+      wrap.style.left = `${leftPct}%`;
+      wrap.style.setProperty("--rise-duration", `${duration}s`);
+      wrap.style.setProperty("--sway-x", `${sway}px`);
+      wrap.style.setProperty("--bubble-opacity", opacity);
+      wrap.style.animationDelay = `${delay}s`;
 
-      bubble.addEventListener("click", (e) => {
+      let popped = false;
+      wrap.addEventListener("pointerdown", (e) => {
         e.stopPropagation();
-        if (bubble.classList.contains("is-popping")) return;
+        if (popped) return;
+        popped = true;
 
+        // Freeze the outer wrapper in place so the bubble never shifts when popping
+        wrap.style.animationPlayState = "paused";
+        wrap.style.pointerEvents = "none";
         bubble.classList.add("is-popping");
         AeroSound.pop();
 
@@ -378,12 +409,12 @@
         }
 
         setTimeout(() => {
-          bubble.remove();
+          wrap.remove();
           createBubble(false);
-        }, 300);
+        }, 280);
       });
 
-      layer.appendChild(bubble);
+      layer.appendChild(wrap);
     }
 
     for (let i = 0; i < BUBBLE_COUNT; i++) {

@@ -272,7 +272,11 @@
       const iconSvg = ICONS[project.icon] || ICONS.code;
 
       const tagsHtml = (project.tags || [])
-        .map((tag) => `<span class="tech-tag">${escapeHtml(tag)}</span>`)
+        .map((tag) =>
+          project.comingSoon
+            ? `<span class="tech-tag">${escapeHtml(tag)}</span>`
+            : `<a href="https://www.google.com/search?q=${encodeURIComponent(tag)}" target="_blank" rel="noopener noreferrer" class="tech-tag tech-tag-link" data-sfx="hover click" title="Search &quot;${escapeAttr(tag)}&quot;">${escapeHtml(tag)}</a>`
+        )
         .join("");
 
       const privateBadge = project.privateRepo

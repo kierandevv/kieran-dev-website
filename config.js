@@ -15,7 +15,7 @@ window.SITE_CONFIG = {
     bio: [
       "{greeting}! I'm Kieran, a developer who loves to create pretty much about anything I'm currently interested in! This is my corner of the internet where I build projects and share them."
     ],
-    interests: ["AI", "video games", "reverse engineering", "software"]
+    interests: ["AI", "Video Games", "Reverse Engineering", "Software"]
   },
 
   /**

@@ -54,7 +54,7 @@ window.SITE_CONFIG = {
         "A ReShade add-on bringing NVIDIA Reflex 2 Frame Warp and Reflex Low Latency to Just Cause 3, with camera draw-ahead, third-person stencil masking, and display-rate warping.",
       tags: ["C++", "NVIDIA Reflex 2", "ReShade", "Reverse Engineering"],
       githubUrl: "https://github.com/kierandevv/JC3-NVIDIA-Reflex-2",
-      releasesUrl: "",
+      releasesUrl: "https://github.com/kierandevv/JC3-NVIDIA-Reflex-2/releases",
       liveUrl: "",
       accent: "cobalt",
       icon: "zap"

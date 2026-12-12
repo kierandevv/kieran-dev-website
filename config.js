@@ -49,13 +49,15 @@ window.SITE_CONFIG = {
       icon: "music"
     },
     {
-      title: "Coming Soon",
+      title: "JC3 NVIDIA Reflex 2",
       description:
-        "Another upcoming project slot reserved for future builds and experiments.",
-      tags: ["In Development"],
-      comingSoon: true,
+        "A ReShade add-on bringing NVIDIA Reflex 2 Frame Warp and Reflex Low Latency to Just Cause 3, with camera draw-ahead, third-person stencil masking, and display-rate warping.",
+      tags: ["C++", "NVIDIA Reflex 2", "ReShade", "Reverse Engineering"],
+      githubUrl: "https://github.com/kierandevv/JC3-NVIDIA-Reflex-2",
+      releasesUrl: "",
+      liveUrl: "",
       accent: "cobalt",
-      icon: "terminal"
+      icon: "zap"
     },
     {
       title: "Coming Soon",
